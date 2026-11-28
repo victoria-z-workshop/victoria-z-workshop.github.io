@@ -6,7 +6,7 @@ window.BOOK_AUDIO_CONFIG = {
   authorName: "Victoria Wanchen Zhang",
   seriesName: "Vargarnas Öde",
   seriesPart: "Del 1",
-  publicationDate: "2026-11-09",
+  publicationDate: "2026-12-12",
   publisher: "Wei Huang",
   pages: 202,
   isbn: "9789153152941",
@@ -115,36 +115,41 @@ window.BOOK_AUDIO_CONFIG = {
       id: "kapitel-08",
       title: "Kapitel 8: Det osynliga fängelset",
       access: "protected",
-      published: false,
-      filename: "12-kapitel-08.mp3"
+      published: true,
+      filename: "12-kapitel-08.mp3",
+      duration: "41:21"
     },
     {
       id: "kapitel-09",
       title: "Kapitel 9: Det tvåsidiga livet",
       access: "protected",
-      published: false,
-      filename: "13-kapitel-09.mp3"
+      published: true,
+      filename: "13-kapitel-09.mp3",
+      duration: "15:54"
     },
     {
       id: "kapitel-10",
       title: "Kapitel 10: Vägar vi skapar, vägar vi går",
       access: "protected",
-      published: false,
-      filename: "14-kapitel-10.mp3"
+      published: true,
+      filename: "14-kapitel-10.mp3",
+      duration: "23:15"
     },
     {
       id: "kapitel-11",
       title: "Kapitel 11: Ljus och lågor",
       access: "protected",
-      published: false,
-      filename: "15-kapitel-11.mp3"
+      published: true,
+      filename: "15-kapitel-11.mp3",
+      duration: "13:00"
     },
     {
       id: "forfattarens-tack",
       title: "Författarens tack",
       access: "protected",
-      published: false,
-      filename: "16-forfattarens-tack.mp3"
+      published: true,
+      filename: "16-forfattarens-tack.mp3",
+      duration: "02:27"
     }
   ]
 };
